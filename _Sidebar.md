@@ -1,6 +1,6 @@
 **Wiki**
 
-* Home
+* [Home](https://github.com/2ra3/tutorials/wiki)
 
 **Getting Strted on Windows**
 
