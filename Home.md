@@ -4,4 +4,4 @@
 ***
 
 
-More to come soon.
+More info to come soon.
